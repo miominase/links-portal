@@ -219,6 +219,17 @@
       "section": "cp",
       "hidden": false,
       "order": 6
+    },
+    {
+      "id": "cp-sns-petit-2",
+      "url": "https://sns.petit.gift/campaigns/ru5SEdxV/7qQaaZD7Zrfbdn6GZFafZWP0tvIvzQCR",
+      "image": "img/poke-0612.png",
+      "title": "晴れ風アンケなし",
+      "date": "",
+      "end": "",
+      "section": "cp",
+      "hidden": false,
+      "order": 7
     }
   ]
 }
