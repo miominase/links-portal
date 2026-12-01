@@ -208,6 +208,17 @@
       "section": "sec1",
       "hidden": false,
       "order": 10
+    },
+    {
+      "id": "cp-torys-cvs-2612-campaign",
+      "url": "https://torys-cvs-2612.campaign.suntory.co.jp/campaigns/tbBtQpyb3t/tU7aS8lnO6AN6fM1rlcEwQP3r0KjNgGE?utm_source=line&utm_medium=mission&utm_campaign=tbBtQpyb3t",
+      "image": "img/poke-1003.png",
+      "title": "トリス",
+      "date": "",
+      "end": "",
+      "section": "cp",
+      "hidden": false,
+      "order": 6
     }
   ]
 }
