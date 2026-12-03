@@ -230,6 +230,17 @@
       "section": "cp",
       "hidden": false,
       "order": 7
+    },
+    {
+      "id": "cp-redbull202612campaign-belugacpn",
+      "url": "https://redbull202612campaign.belugacpn.jp/top",
+      "image": "img/poke-0225.png",
+      "title": "レッドブル",
+      "date": "",
+      "end": "",
+      "section": "cp",
+      "hidden": false,
+      "order": 8
     }
   ]
 }
