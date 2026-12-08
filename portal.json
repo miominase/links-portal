@@ -31,7 +31,7 @@
       "end": "2026-12-01",
       "section": "cp",
       "hidden": true,
-      "order": 2
+      "order": 3
     },
     {
       "id": "cp-draw2-harekaze",
@@ -42,7 +42,7 @@
       "end": "2026-11-30",
       "section": "cp",
       "hidden": true,
-      "order": 3
+      "order": 4
     },
     {
       "id": "cp-lawson-aquarius",
@@ -75,7 +75,7 @@
       "end": "2026-12-04",
       "section": "cp",
       "hidden": true,
-      "order": 4
+      "order": 5
     },
     {
       "id": "cp-draw9-asahizero",
@@ -86,7 +86,7 @@
       "end": "2026-12-14",
       "section": "cp",
       "hidden": false,
-      "order": 1
+      "order": 2
     },
     {
       "id": "cp-shop-kurasushi",
@@ -108,7 +108,7 @@
       "end": "2026-12-04",
       "section": "cp",
       "hidden": false,
-      "order": 5
+      "order": 6
     },
     {
       "id": "cp-qoo",
@@ -218,7 +218,7 @@
       "end": "",
       "section": "cp",
       "hidden": false,
-      "order": 6
+      "order": 7
     },
     {
       "id": "cp-sns-petit-2",
@@ -229,7 +229,7 @@
       "end": "",
       "section": "cp",
       "hidden": false,
-      "order": 7
+      "order": 8
     },
     {
       "id": "cp-redbull202612campaign-belugacpn",
@@ -240,7 +240,18 @@
       "end": "",
       "section": "cp",
       "hidden": false,
-      "order": 8
+      "order": 9
+    },
+    {
+      "id": "cp-kirin-nodogoshi-39051",
+      "url": "https://cp.kirin.jp/lot/39051",
+      "image": "img/poke-0746.png",
+      "title": "のどごし生",
+      "date": "12/14",
+      "end": "2026-12-21",
+      "section": "cp",
+      "hidden": false,
+      "order": 1
     }
   ]
 }
