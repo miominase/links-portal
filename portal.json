@@ -274,6 +274,17 @@
       "section": "cp",
       "hidden": false,
       "order": 11
+    },
+    {
+      "id": "cp-modcp-allfree",
+      "url": "https://modcp.suntory.co.jp/B2612ALF1/top/",
+      "image": "img/poke-0437.png",
+      "title": "オールフリー",
+      "date": "",
+      "end": "2026-12-25",
+      "section": "cp",
+      "hidden": false,
+      "order": 12
     }
   ]
 }
