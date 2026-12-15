@@ -252,6 +252,17 @@
       "section": "cp",
       "hidden": false,
       "order": 1
+    },
+    {
+      "id": "cp-sns-petit-thedry",
+      "url": "https://sns.petit.gift/campaigns/vp4WmNUfWG/I3BNfRKBdve4xreFTiuZAf8gyu6piuPp",
+      "image": "img/poke-0870.png",
+      "title": "THE DRY",
+      "date": "",
+      "end": "2026-12-28",
+      "section": "cp",
+      "hidden": false,
+      "order": 10
     }
   ]
 }
