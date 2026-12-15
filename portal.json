@@ -263,6 +263,17 @@
       "section": "cp",
       "hidden": false,
       "order": 10
+    },
+    {
+      "id": "cp-sns-petit-ichiban",
+      "url": "https://sns.petit.gift/campaigns/D3YfK4rW/nxNGYw50xvudc8fW7bRe2LEFrQ9Gbuca",
+      "image": "img/poke-0459.png",
+      "title": "一番搾り",
+      "date": "",
+      "end": "2026-12-21",
+      "section": "cp",
+      "hidden": false,
+      "order": 11
     }
   ]
 }
