@@ -296,6 +296,17 @@
       "section": "cp",
       "hidden": false,
       "order": 13
+    },
+    {
+      "id": "cp-modcp-kinmugi",
+      "url": "https://modcp.suntory.co.jp/B2612KMG1/top/",
+      "image": "img/poke-0186.png",
+      "title": "金麦",
+      "date": "",
+      "end": "2026-12-27",
+      "section": "cp",
+      "hidden": false,
+      "order": 14
     }
   ]
 }
