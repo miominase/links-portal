@@ -285,6 +285,17 @@
       "section": "cp",
       "hidden": false,
       "order": 12
+    },
+    {
+      "id": "cp-sns-petit-takohai",
+      "url": "https://sns.petit.gift/campaigns/HsU7DzV4Fp/fZfC7W3kkjS9KFsurbwOK92jkPwx29WA",
+      "image": "img/poke-0076.png",
+      "title": "タコハイ ドコモ限定",
+      "date": "",
+      "end": "2027-01-04",
+      "section": "cp",
+      "hidden": false,
+      "order": 13
     }
   ]
 }
